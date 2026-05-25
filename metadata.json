@@ -1,0 +1,6 @@
+{
+  "name": "Aeterna: Chronicles of War",
+  "description": "A premium cinematic history platform exploring the world's greatest battles and wars from antiquity to modern times.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
